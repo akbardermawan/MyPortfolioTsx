@@ -12,15 +12,17 @@ import {
 
 //pages
 import Home from "./pages/Home.tsx";
-import Portfolio from "./pages/Portfolio.tsx";
+import Projects from "./pages/Projects.tsx";
 import Contact from "./pages/Contact.tsx";
+import Profile from "./pages/Profile.tsx";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<App />}>
       <Route index={true} path="/" element={<Home />} />
-      <Route path="/portfolio" element={<Portfolio />} />
+      <Route path="/projects" element={<Projects />} />
       <Route path="/contact" element={<Contact />} />
+      <Route path="/profile" element={<Profile />} />
     </Route>
   )
 );

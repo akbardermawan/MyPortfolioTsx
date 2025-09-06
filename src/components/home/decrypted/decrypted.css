@@ -1,0 +1,14 @@
+.revealed {
+  color: #22c55e; /* hijau */
+  transition: color 0.2s ease;
+  font-size: 2rem;
+}
+
+.encrypted {
+  color: #a1a1aa; /* abu-abu */
+  opacity: 0.6;
+}
+
+.all-letters {
+  letter-spacing: 0.05em;
+}

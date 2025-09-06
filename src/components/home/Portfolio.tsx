@@ -1,7 +1,8 @@
 const Portfolio = () => {
   return (
     <div>
-      <h1>Portfolio</h1>
+      <div>Project</div>
+      <div>More Project </div>
     </div>
   );
 };
